@@ -1,0 +1,217 @@
+Using pip 26.1.2 from /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/pip (python 3.10)
+Collecting adam-atan2
+  Downloading adam_atan2-0.0.3.tar.gz (11 kB)
+  Preparing metadata (pyproject.toml): started
+  Running command Preparing metadata (pyproject.toml)
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+
+          License :: OSI Approved :: Apache Software License
+
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+
+  !!
+    self._finalize_license_expression()
+  running dist_info
+  creating /tmp/pip-modern-metadata-1uw97uik/adam_atan2.egg-info
+  writing /tmp/pip-modern-metadata-1uw97uik/adam_atan2.egg-info/PKG-INFO
+  writing dependency_links to /tmp/pip-modern-metadata-1uw97uik/adam_atan2.egg-info/dependency_links.txt
+  writing top-level names to /tmp/pip-modern-metadata-1uw97uik/adam_atan2.egg-info/top_level.txt
+  writing manifest file '/tmp/pip-modern-metadata-1uw97uik/adam_atan2.egg-info/SOURCES.txt'
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/vcs_versioning/overrides.py:609: UserWarning: No GlobalOverrides context is active. Auto-creating one with SETUPTOOLS_SCM prefix for backwards compatibility. Consider using 'with GlobalOverrides.from_env("YOUR_TOOL"):' explicitly.
+    return get_active_overrides().subprocess_timeout
+  [06/10/26 21:00:49] ERROR    listing git files failed - pretending    _git.py:37
+                               there aren't any
+  reading manifest file '/tmp/pip-modern-metadata-1uw97uik/adam_atan2.egg-info/SOURCES.txt'
+  adding license file 'LICENSE'
+  writing manifest file '/tmp/pip-modern-metadata-1uw97uik/adam_atan2.egg-info/SOURCES.txt'
+  creating '/tmp/pip-modern-metadata-1uw97uik/adam_atan2-0.0.3.dist-info'
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: adam-atan2
+  Building wheel for adam-atan2 (pyproject.toml): started
+  Running command Building wheel for adam-atan2 (pyproject.toml)
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+
+          License :: OSI Approved :: Apache Software License
+
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+
+  !!
+    self._finalize_license_expression()
+  running bdist_wheel
+  running build
+  running build_py
+  creating build/lib.linux-x86_64-cpython-310/adam_atan2
+  copying adam_atan2/adam_atan2.py -> build/lib.linux-x86_64-cpython-310/adam_atan2
+  copying adam_atan2/adam_atan2_test.py -> build/lib.linux-x86_64-cpython-310/adam_atan2
+  copying adam_atan2/__init__.py -> build/lib.linux-x86_64-cpython-310/adam_atan2
+  running build_ext
+  building 'adam_atan2_backend' extension
+  creating /tmp/pip-install-m3kydf_r/adam-atan2_c524ec0d009a40839e4e3fe87145e559/build/temp.linux-x86_64-cpython-310/csrc
+  [1/2] /home/dm57767/miniconda3/envs/trm/bin/nvcc -MD -MF /tmp/pip-install-m3kydf_r/adam-atan2_c524ec0d009a40839e4e3fe87145e559/build/temp.linux-x86_64-cpython-310/csrc/ops.o.d -I/tmp/pip-install-m3kydf_r/adam-atan2_c524ec0d009a40839e4e3fe87145e559/csrc -I/home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include -I/home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -I/home/dm57767/miniconda3/envs/trm/include -I/home/dm57767/miniconda3/envs/trm/include/python3.10 -c -c /tmp/pip-install-m3kydf_r/adam-atan2_c524ec0d009a40839e4e3fe87145e559/csrc/ops.cu -o /tmp/pip-install-m3kydf_r/adam-atan2_c524ec0d009a40839e4e3fe87145e559/build/temp.linux-x86_64-cpython-310/csrc/ops.o -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"'' -O2 -std=c++17 --expt-extended-lambda --generate-code=arch=compute_80,code=sm_80 --generate-code=arch=compute_89,code=sm_89 --generate-code=arch=compute_90,code=sm_90 --generate-code=arch=compute_86,code=sm_86 -DTORCH_API_INCLUDE_EXTENSION_H -DTORCH_EXTENSION_NAME=adam_atan2_backend -ccbin /home/dm57767/miniconda3/envs/trm/bin/x86_64-conda-linux-gnu-cc
+  nvcc warning : incompatible redefinition for option 'compiler-bindir', the last value of this option was used
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(89): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool view_replay_enabled_ : 1 = false;
+                                    ^
+
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(90): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool grad_layout_enforcement_enabled_ : 1 = true;
+                                                ^
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(89): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool view_replay_enabled_ : 1 = false;
+                                    ^
+
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(90): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool grad_layout_enforcement_enabled_ : 1 = true;
+                                                ^
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(89): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool view_replay_enabled_ : 1 = false;
+                                    ^
+
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(90): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool grad_layout_enforcement_enabled_ : 1 = true;
+                                                ^
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(89): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool view_replay_enabled_ : 1 = false;
+                                    ^
+
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(90): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool grad_layout_enforcement_enabled_ : 1 = true;
+                                                ^
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(89): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool view_replay_enabled_ : 1 = false;
+                                    ^
+
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(90): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool grad_layout_enforcement_enabled_ : 1 = true;
+                                                ^
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h:89:33: warning: default member initializers for bit-fields only available with '-std=c++20' or '-std=gnu++20'
+     89 |   bool view_replay_enabled_ : 1 = false;
+        |                                 ^
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h:90:45: warning: default member initializers for bit-fields only available with '-std=c++20' or '-std=gnu++20'
+     90 |   bool grad_layout_enforcement_enabled_ : 1 = true;
+        |                                             ^
+  [2/2] /home/dm57767/miniconda3/envs/trm/bin/nvcc -MD -MF /tmp/pip-install-m3kydf_r/adam-atan2_c524ec0d009a40839e4e3fe87145e559/build/temp.linux-x86_64-cpython-310/csrc/adam_atan2.o.d -I/tmp/pip-install-m3kydf_r/adam-atan2_c524ec0d009a40839e4e3fe87145e559/csrc -I/home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include -I/home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -I/home/dm57767/miniconda3/envs/trm/include -I/home/dm57767/miniconda3/envs/trm/include/python3.10 -c -c /tmp/pip-install-m3kydf_r/adam-atan2_c524ec0d009a40839e4e3fe87145e559/csrc/adam_atan2.cu -o /tmp/pip-install-m3kydf_r/adam-atan2_c524ec0d009a40839e4e3fe87145e559/build/temp.linux-x86_64-cpython-310/csrc/adam_atan2.o -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"'' -O2 -std=c++17 --expt-extended-lambda --generate-code=arch=compute_80,code=sm_80 --generate-code=arch=compute_89,code=sm_89 --generate-code=arch=compute_90,code=sm_90 --generate-code=arch=compute_86,code=sm_86 -DTORCH_API_INCLUDE_EXTENSION_H -DTORCH_EXTENSION_NAME=adam_atan2_backend -ccbin /home/dm57767/miniconda3/envs/trm/bin/x86_64-conda-linux-gnu-cc
+  nvcc warning : incompatible redefinition for option 'compiler-bindir', the last value of this option was used
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(89): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool view_replay_enabled_ : 1 = false;
+                                    ^
+
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(90): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool grad_layout_enforcement_enabled_ : 1 = true;
+                                                ^
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(89): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool view_replay_enabled_ : 1 = false;
+                                    ^
+
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(90): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool grad_layout_enforcement_enabled_ : 1 = true;
+                                                ^
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(89): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool view_replay_enabled_ : 1 = false;
+                                    ^
+
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(90): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool grad_layout_enforcement_enabled_ : 1 = true;
+                                                ^
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(89): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool view_replay_enabled_ : 1 = false;
+                                    ^
+
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(90): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool grad_layout_enforcement_enabled_ : 1 = true;
+                                                ^
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(89): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool view_replay_enabled_ : 1 = false;
+                                    ^
+
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h(90): warning #3306-D: a default bit-field initializer is a C++20 feature
+      bool grad_layout_enforcement_enabled_ : 1 = true;
+                                                ^
+
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h:89:33: warning: default member initializers for bit-fields only available with '-std=c++20' or '-std=gnu++20'
+     89 |   bool view_replay_enabled_ : 1 = false;
+        |                                 ^
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/include/c10/core/AutogradState.h:90:45: warning: default member initializers for bit-fields only available with '-std=c++20' or '-std=gnu++20'
+     90 |   bool grad_layout_enforcement_enabled_ : 1 = true;
+        |                                             ^
+  /home/dm57767/miniconda3/envs/trm/bin/x86_64-conda-linux-gnu-c++ -fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /home/dm57767/miniconda3/envs/trm/include -I/home/dm57767/miniconda3/envs/trm/targets/x86_64-linux/include -L/home/dm57767/miniconda3/envs/trm/targets/x86_64-linux/lib -L/home/dm57767/miniconda3/envs/trm/targets/x86_64-linux/lib/stubs -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /home/dm57767/miniconda3/envs/trm/include -I/home/dm57767/miniconda3/envs/trm/targets/x86_64-linux/include -L/home/dm57767/miniconda3/envs/trm/targets/x86_64-linux/lib -L/home/dm57767/miniconda3/envs/trm/targets/x86_64-linux/lib/stubs -pthread -B /home/dm57767/miniconda3/envs/trm/compiler_compat -shared -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,-rpath,/home/dm57767/miniconda3/envs/trm/lib -Wl,-rpath-link,/home/dm57767/miniconda3/envs/trm/lib -L/home/dm57767/miniconda3/envs/trm/lib -L/home/dm57767/miniconda3/envs/trm/targets/x86_64-linux/lib -L/home/dm57767/miniconda3/envs/trm/targets/x86_64-linux/lib/stubs -fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /home/dm57767/miniconda3/envs/trm/include -I/home/dm57767/miniconda3/envs/trm/targets/x86_64-linux/include -L/home/dm57767/miniconda3/envs/trm/targets/x86_64-linux/lib -L/home/dm57767/miniconda3/envs/trm/targets/x86_64-linux/lib/stubs -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /home/dm57767/miniconda3/envs/trm/include -I/home/dm57767/miniconda3/envs/trm/targets/x86_64-linux/include -L/home/dm57767/miniconda3/envs/trm/targets/x86_64-linux/lib -L/home/dm57767/miniconda3/envs/trm/targets/x86_64-linux/lib/stubs /tmp/pip-install-m3kydf_r/adam-atan2_c524ec0d009a40839e4e3fe87145e559/build/temp.linux-x86_64-cpython-310/csrc/adam_atan2.o /tmp/pip-install-m3kydf_r/adam-atan2_c524ec0d009a40839e4e3fe87145e559/build/temp.linux-x86_64-cpython-310/csrc/ops.o -L/home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/torch/lib -L/home/dm57767/miniconda3/envs/trm/lib -lc10 -ltorch -ltorch_cpu -ltorch_python -lcudart -lc10_cuda -ltorch_cuda -o build/lib.linux-x86_64-cpython-310/adam_atan2_backend.cpython-310-x86_64-linux-gnu.so
+  installing to build/bdist.linux-x86_64/wheel
+  running install
+  running install_lib
+  creating build/bdist.linux-x86_64/wheel
+  copying build/lib.linux-x86_64-cpython-310/adam_atan2_backend.cpython-310-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/.
+  creating build/bdist.linux-x86_64/wheel/adam_atan2
+  copying build/lib.linux-x86_64-cpython-310/adam_atan2/adam_atan2.py -> build/bdist.linux-x86_64/wheel/./adam_atan2
+  copying build/lib.linux-x86_64-cpython-310/adam_atan2/adam_atan2_test.py -> build/bdist.linux-x86_64/wheel/./adam_atan2
+  copying build/lib.linux-x86_64-cpython-310/adam_atan2/__init__.py -> build/bdist.linux-x86_64/wheel/./adam_atan2
+  running install_egg_info
+  running egg_info
+  writing adam_atan2.egg-info/PKG-INFO
+  writing dependency_links to adam_atan2.egg-info/dependency_links.txt
+  writing top-level names to adam_atan2.egg-info/top_level.txt
+  /home/dm57767/miniconda3/envs/trm/lib/python3.10/site-packages/vcs_versioning/overrides.py:609: UserWarning: No GlobalOverrides context is active. Auto-creating one with SETUPTOOLS_SCM prefix for backwards compatibility. Consider using 'with GlobalOverrides.from_env("YOUR_TOOL"):' explicitly.
+    return get_active_overrides().subprocess_timeout
+  [06/10/26 21:02:20] ERROR    listing git files failed - pretending    _git.py:37
+                               there aren't any
+  reading manifest file 'adam_atan2.egg-info/SOURCES.txt'
+  adding license file 'LICENSE'
+  writing manifest file 'adam_atan2.egg-info/SOURCES.txt'
+  Copying adam_atan2.egg-info to build/bdist.linux-x86_64/wheel/./adam_atan2-0.0.3-py3.10.egg-info
+  running install_scripts
+  creating build/bdist.linux-x86_64/wheel/adam_atan2-0.0.3.dist-info/WHEEL
+  creating '/tmp/pip-ephem-wheel-cache-m1nq8gcy/wheels/8e/79/b9/e3edcc5f7812e0e4f909654fb6b39950854a66042fd2f84424/tmp4fzf1asz/.tmp-3l5xnx2g/adam_atan2-0.0.3-cp310-cp310-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+  adding 'adam_atan2_backend.cpython-310-x86_64-linux-gnu.so'
+  adding 'adam_atan2/__init__.py'
+  adding 'adam_atan2/adam_atan2.py'
+  adding 'adam_atan2/adam_atan2_test.py'
+  adding 'adam_atan2-0.0.3.dist-info/licenses/LICENSE'
+  adding 'adam_atan2-0.0.3.dist-info/METADATA'
+  adding 'adam_atan2-0.0.3.dist-info/WHEEL'
+  adding 'adam_atan2-0.0.3.dist-info/top_level.txt'
+  adding 'adam_atan2-0.0.3.dist-info/RECORD'
+  removing build/bdist.linux-x86_64/wheel
+  Building wheel for adam-atan2 (pyproject.toml): finished with status 'done'
+  Created wheel for adam-atan2: filename=adam_atan2-0.0.3-cp310-cp310-linux_x86_64.whl size=213903 sha256=26525efd6d3af169629b842f73a6cda9fd6fe26c7573351f323ac484bfed059f
+  Stored in directory: /tmp/pip-ephem-wheel-cache-m1nq8gcy/wheels/8e/79/b9/e3edcc5f7812e0e4f909654fb6b39950854a66042fd2f84424
+Successfully built adam-atan2
+Installing collected packages: adam-atan2
+Successfully installed adam-atan2-0.0.3
